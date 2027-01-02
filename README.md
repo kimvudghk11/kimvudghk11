@@ -2,7 +2,7 @@
 
 # 안녕하세요, 백엔드 개발자 김평화입니다 👋
 
-**천재적인 재능은 없을지 몰라도, 원인을 찾을 때까지 매달리는 근성만큼은 누구보다 자신 있습니다.**
+**"오늘 던진 물음표로, 내일의 느낌표를 만듭니다."**
 
 [![Blog](https://img.shields.io/badge/Blog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@kimvudghk11/posts)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/%ED%8F%89%ED%99%94-%EA%B9%80-b022863a0)
